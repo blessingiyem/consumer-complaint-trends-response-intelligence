@@ -1,0 +1,10 @@
+Product,count,mean,median,max
+Checking or savings account,24814,1.2332957201579753,0.0,130
+Credit card or prepaid card,16197,1.1273692659134407,0.0,181
+"Credit reporting, credit repair services, or other personal consumer reports",7710,0.7400778210116732,0.0,63
+Debt collection,2736,1.6432748538011697,0.0,275
+"Money transfer, virtual currency, or money service",3453,1.0640023168259485,0.0,79
+Mortgage,6601,1.8607786698985003,0.0,179
+"Payday loan, title loan, or personal loan",333,1.6756756756756757,0.0,26
+Student loan,39,2.128205128205128,0.0,23
+Vehicle loan or lease,633,1.4407582938388626,0.0,49
