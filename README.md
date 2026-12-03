@@ -97,8 +97,8 @@ See the `docs/` folder for the data-quality assessment, KPI definitions, validat
 
 ## Dashboard and presentation links
 
-- Tableau Public: *Add the published workbook URL here.*
-- [Download the Tableau workbook](tableau/Blessing%20Iyem%20AnalystLab%20Africa%20Week%204%20Assignment.twbx)
+- **[View the interactive Tableau Public dashboards](https://public.tableau.com/app/profile/blessing.iyem/viz/BlessingIyemAnalystLabAfricaWeek4Assignment/ComplaintTimelineAnalysis)**
+- [Download the Tableau workbook](tableau/Blessing%20Iyem%20AnalystLab%20Week%204%20Assignment.twbx)
 
 ### Dashboard previews
 
